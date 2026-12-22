@@ -225,3 +225,12 @@ For questions, collaborations, or feedback, please reach out:
 
 * **Email**: [frab22207@gmail.com](mailto:frab22207@gmail.com)
 
+---
+
+## 📄 License
+
+Copyright (C) 2025 Francesco Bianchi
+
+The code and reports are released under the [GNU Affero General Public License v3.0](LICENSE) or (at your option) any later version. If you distribute them, or let users interact over a network with a modified version, you must make the corresponding source code available under the same license.
+
+The original dataset was provided by Prof. Claudio Ferretti: the license covers only my own contributions to the files in `DATASETS/` (such as relabelling and selection), not the original data.
